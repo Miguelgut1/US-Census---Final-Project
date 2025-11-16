@@ -1,0 +1,37 @@
+---
+title: "Notes"
+format: html
+---
+
+## Data sources & key variables
+
+### Decennial Census (2000, 2010, 2020) – tract level, Dallas County
+
+File: `data/processed/dallas_decennial_tract_2000_2010_2020.csv`
+
+- `geoid` – Census tract GEOID (county + tract)
+- `name` – Census tract name (includes county + state)
+- `year` – Census year (2000, 2010, 2020)
+- `total_pop` – Total population (decennial count)
+- `housing_units` – Total housing units (decennial count)
+
+### ACS 5-year (2010, 2020) – tract level, Dallas County
+
+File: `data/processed/dallas_acs_tract_2010_2020.csv`
+
+- `median_hh_income` – Median household income (in inflation-adjusted dollars for that ACS year)
+- `tenure_total_occupied` – Total occupied housing units
+- `tenure_owner` – Owner-occupied housing units
+- `tenure_renter` – Renter-occupied housing units
+- `owner_share` – `tenure_owner / tenure_total_occupied` (homeownership rate)
+- `renter_share` – `tenure_renter / tenure_total_occupied` (renter rate)
+
+### FRED HPI (macro context, Dallas–Plano–Irving, TX)
+
+File: `data/processed/dallas_fred_hpi_quarterly_1990_onwards.csv`
+
+- `date` – Quarter date
+- `series_id` – FRED series (`ATNHPIUS19124Q`)
+- `hpi_value` – House Price Index (index, not dollars)
+- `year` – Calendar year
+- `quarter` – Quarter number (1–4)
